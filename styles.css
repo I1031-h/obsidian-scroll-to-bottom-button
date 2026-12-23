@@ -1,0 +1,32 @@
+button.scroll-to-bottom-button {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  position: fixed;
+  left: 50%;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 82px);
+  transform: translateX(-50%);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 999px !important;
+  background: rgba(5, 5, 5, 0.55) !important;
+  background-color: rgba(5, 5, 5, 0.55) !important;
+  color: rgba(235, 235, 235, 0.82) !important;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.3) !important;
+  font-size: 20px;
+  line-height: 1;
+  touch-action: manipulation;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+button.scroll-to-bottom-button:active {
+  transform: translateX(-50%) scale(0.96);
+  background: rgba(20, 20, 20, 0.72) !important;
+  background-color: rgba(20, 20, 20, 0.72) !important;
+}
