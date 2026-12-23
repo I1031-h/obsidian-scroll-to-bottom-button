@@ -1,1 +1,1 @@
-{"author":"Muse","description":"A floating button at the bottom center that scrolls to the end of the current note.","id":"scroll-to-bottom-button","isDesktopOnly":false,"minAppVersion":"1.0.0","name":"Scroll to Bottom Button","version":"0.1.0"}
+{"author": "Muse", "description": "A floating button at the bottom center that scrolls to the end of the current note.", "id": "scroll-to-bottom-button", "isDesktopOnly": false, "minAppVersion": "1.0.0", "name": "Scroll to Bottom Button", "version": "0.1.1"}
